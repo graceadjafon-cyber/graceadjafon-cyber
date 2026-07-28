@@ -1,33 +1,29 @@
-# 👋 Salut, moi c'est Grace
+# Hi, I'm Grâce ADJAFON 👋
 
-Développeuse PHP passionnée par la gestion et la trésorerie.
+Computer Science Graduate passionate about Artificial Intelligence, Software Development and Digital Health.
 
-## 🔥 Projet principal
-🔹 **[Trésor-Royal](https://github.com/gracejadifon-cyber/Tresor-Royal)**  
-Application de gestion de trésorerie en PHP
+## About Me
 
-## 🛠️ Technologies
-- PHP, MySQL
-- Git & GitHub
-- HTML/CSS
+I recently graduated with a Bachelor's Degree in Information Systems and Software.
 
-## 📊 Mes stats GitHub
+I enjoy learning new technologies and building software solutions that solve real-world problems.
 
-![Stats GitHub](https://github-readme-stats.vercel.app/api?username=gracejadifon-cyber&show_icons=true&theme=default)
+My interests include:
 
-![Top Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=gracejadifon-cyber)
+- Artificial Intelligence
+- Software Development
+- Digital Health
+- Data Analysis
 
-<!--
-**graceadjafon-cyber/graceadjafon-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Featured Projects
 
-Here are some ideas to get you started:
+- 🏥 Voice-Based Medical Assistance Chatbot
+- 💰 Trésor Royal
+- 🛵 Zem-Cyti
+- 🎫 Billetterie Benin
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+
+📧 graceadjafon@gmail.com
+
+📍 Cotonou, Benin
